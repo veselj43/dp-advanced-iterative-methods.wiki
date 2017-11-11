@@ -1,4 +1,3 @@
-# Key packages
 Packages or libraries used to handle key behavior of the application.
 
 ## idb
