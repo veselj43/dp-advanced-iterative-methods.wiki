@@ -1,4 +1,4 @@
-##HI-FI prototype
+## HI-FI prototype
 - download u instance
 - bootstrap tooltip (? u generatoru, popr. info u tlacitek)
 - disablovat vsechny akce pri vypoctu
