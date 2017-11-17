@@ -14,3 +14,9 @@ Managing state and works with database.
 
 ## worker-loader
 Web workers loaded using webpack. Because coputing souldn't block UI.
+
+## sweet-modal-vue
+http://sweet-modal-vue.adepto.as/
+
+## vue-directive-tooltip
+https://hekigan.github.io/vue-directive-tooltip/
