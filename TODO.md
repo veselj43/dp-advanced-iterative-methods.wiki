@@ -3,7 +3,7 @@ done:
 - download u instance (+ ukladat instance do db)
 - disablovat vsechny akce pri vypoctu
 - tooltip (? u generatoru, popr. info u tlacitek)
+- moznost porovnani grafu v historii a pridat radky do vysledkove tabulky
 
 todo:
-- v reseni zobrazit parametry instance a pridat radky do vysledkove tabulky
-- moznost porovnani grafu v historii
+- v reseni zobrazit parametry instance
