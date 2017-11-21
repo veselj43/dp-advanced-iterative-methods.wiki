@@ -6,4 +6,4 @@ done:
 - moznost porovnani grafu v historii a pridat radky do vysledkove tabulky
 
 todo:
-- v reseni zobrazit parametry instance
+- pri kliknuti na ikonku trash - modal na potvrzeni
