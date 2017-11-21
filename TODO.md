@@ -4,6 +4,6 @@ done:
 - disablovat vsechny akce pri vypoctu
 - tooltip (? u generatoru, popr. info u tlacitek)
 - moznost porovnani grafu v historii a pridat radky do vysledkove tabulky
+- pri kliknuti na ikonku trash - modal na potvrzeni
 
 todo:
-- pri kliknuti na ikonku trash - modal na potvrzeni
