@@ -8,6 +8,6 @@
 - zobrazeni vstupu
 - zvyrazneni datasetu pri najeti na legendu
 
-## to think about
+## To think about
 - je aplikace lepsi pro nas ucel nez jine?
 - co delaji jine lepe?
