@@ -1,9 +1,13 @@
 ## HI-FI prototype
-done:
-- download u instance (+ ukladat instance do db)
-- disablovat vsechny akce pri vypoctu
-- tooltip (? u generatoru, popr. info u tlacitek)
-- moznost porovnani grafu v historii a pridat radky do vysledkove tabulky
-- pri kliknuti na ikonku trash - modal na potvrzeni
+### TODO
+- pretekani doprava (vysledne reseni)
+- preklikavani mezi tabama ("zapomenout" stredni panel), popr. drzet konkretni stav (vyber historie)
+- graf - osa x - moc cisel / logaritmicka osa
 
-todo:
+### Nice-to-have
+- zobrazeni vstupu
+- zvyrazneni datasetu pri najeti na legendu
+
+## to think about
+- je aplikace lepsi pro nas ucel nez jine?
+- co delaji jine lepe?
