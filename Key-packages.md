@@ -5,12 +5,10 @@ IndexedDB using promises instead of callbacks.
 
 https://github.com/jakearchibald/idb
 
-## vue-chartjs
-Used for live preview of coputation.
+## dc.js (includes crossfilter and d3)
+Used for live preview of coputation, results vizualization and comparison.
 
-http://vue-chartjs.org/
-
-http://www.chartjs.org/docs/latest/
+https://dc-js.github.io/dc.js/
 
 ## vue-toasted
 Users need feedback.
