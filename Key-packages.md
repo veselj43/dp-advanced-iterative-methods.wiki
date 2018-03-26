@@ -1,9 +1,9 @@
 Packages or libraries used to handle key behavior of the application.
 
-## idb
-IndexedDB using promises instead of callbacks.
+## zangodb
+MongoDB-like interface for HTML5 IndexedDB
 
-https://github.com/jakearchibald/idb
+https://github.com/erikolson186/zangodb
 
 ## dc.js (includes crossfilter and d3)
 Used for live preview of coputation, results vizualization and comparison.
